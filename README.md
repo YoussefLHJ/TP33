@@ -1,23 +1,28 @@
-## 1. Build Maven réussi du projet Spring Boot
-![img.png](screens/img.png)
+# Spring Boot Kubernetes Deployment
 
-## 2. Construction et exécution d’une image Docker Spring Boot
-![img_1.png](screens/img_1.png)
+A Spring Boot deployment exercise covering Maven packaging, Docker image creation, Kubernetes/Minikube deployment, namespaces, pods, deployments, and service-based API testing.
 
-## 3. Test de l’API REST avec curl (réponse OK)
-![img_2.png](screens/img_2.png)
+## What is demonstrated
 
-## 4. Démarrage réussi du cluster Minikube
-![img_3.png](screens/img_3.png)
+- Spring Boot application packaging with Maven
+- Docker image creation and execution
+- Minikube cluster usage
+- Kubernetes namespaces
+- Deployments and pods
+- Service exposure through NodePort
+- API verification with HTTP requests
 
-## 5. Construction de l’image Docker dans l’environnement Minikube
-![img_4.png](screens/img_4.png)
+## Screenshots
 
-## 6. Création et vérification d’un namespace Kubernetes
-![img_5.png](screens/img_5.png)
+![Maven build](screens/img.png)
+![Docker image](screens/img_1.png)
+![REST API test](screens/img_2.png)
+![Minikube](screens/img_3.png)
+![Docker in Minikube](screens/img_4.png)
+![Namespace](screens/img_5.png)
+![Deployment](screens/img_6.png)
+![NodePort test](screens/img_7.png)
 
-## 7. Déploiement de l’application sur Kubernetes (pods et deployment)
-![img_6.png](screens/img_6.png)
+## Coursework
 
-## 8. Test de l’API via le service Kubernetes (NodePort)
-![img_7.png](screens/img_7.png)
+The repository documents a Kubernetes deployment lab performed locally with Minikube.
